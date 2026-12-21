@@ -1,5 +1,5 @@
 {
-  "originHash" : "a9c479fc9f9cc4fc5f2125775cc76053e2ce329144eff7d554aae983613bf757",
+  "originHash" : "bd72c915401b27813a1c5d6999d2b3fe414a7524260798a81abcb0c696330b03",
   "pins" : [
     {
       "identity" : "fluidaudio",
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swiftlang/swift-testing.git",
       "state" : {
-        "revision" : "804dc4530ef36664e31aaef3aaab1d7dc89a6cc4",
-        "version" : "6.4.1"
+        "revision" : "e8fb4ac7ece3c3ec57adf70afacbb9ee811290dc",
+        "version" : "6.4.4"
       }
     }
   ],
